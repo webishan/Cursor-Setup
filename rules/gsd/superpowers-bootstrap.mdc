@@ -1,0 +1,26 @@
+---
+description: Bootstrap Superpowers skills and workflow defaults
+alwaysApply: true
+---
+
+# Superpowers Bootstrap
+
+Superpowers is installed as a skill. Use Superpowers skills as the default workflow when they match the task.
+
+Skill paths:
+- Cursor: ~/.cursor/skills/superpowers
+- Antigravity: ~/.gemini/antigravity/skills/superpowers
+
+## Core activation
+
+- Start with `superpowers:using-superpowers` behavior for process discipline.
+- Prefer `superpowers:brainstorming` before major implementation work.
+- Use `superpowers:writing-plans` for scoped execution plans.
+- Use `superpowers:subagent-driven-development` (or `superpowers:executing-plans`) to implement approved plans.
+- Use `superpowers:requesting-code-review` before finalizing major steps.
+
+## Enforcement
+
+- Do not skip directly to coding when requirements are ambiguous.
+- Keep verification and test-first thinking active throughout implementation.
+- If user instructions conflict, user instructions take precedence.

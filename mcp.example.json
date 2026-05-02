@@ -1,0 +1,45 @@
+{
+  "mcpServers": {
+    "Magic MCP": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@21st-dev/magic@latest",
+        "API_KEY=\"PASTE_YOUR_21ST_DEV_MAGIC_API_KEY\""
+      ],
+      "env": {}
+    },
+    "github": {
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_TOKEN": "PASTE_YOUR_GITHUB_TOKEN"
+      }
+    },
+    "playwright": {
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "@playwright/mcp@latest"]
+    },
+    "snyk": {
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "snyk-mcp"]
+    },
+    "figma": {
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "figma-developer-mcp", "--stdio"],
+      "env": {
+        "FIGMA_API_KEY": "PASTE_YOUR_FIGMA_DEVELOPER_TOKEN"
+      }
+    },
+    "graphify": {
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "graphify-ts", "mcp"]
+    },
+    "ruflo": {
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "ruflo", "mcp"]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+---
+description: API implementation and endpoint quality standards
+globs: "**/*.{ts,tsx,js,jsx,py,go}"
+alwaysApply: false
+---
+
+# API Rules
+
+- Validate all external input before business logic.
+- Return consistent status codes and error shapes.
+- Avoid leaking internal errors or stack traces to clients.
+- Enforce auth and authorization checks at boundaries.
+- Keep handlers thin and move complex logic into services.

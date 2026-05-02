@@ -1,0 +1,13 @@
+---
+description: Frontend coding standards for React and Next.js UI work
+globs: "**/*.{tsx,jsx,css,scss}"
+alwaysApply: false
+---
+
+# Frontend Rules
+
+- Prefer functional components and hooks.
+- Reuse existing primitives before creating new UI foundations.
+- Keep component logic readable; extract hooks for repeated behavior.
+- Use accessible semantics and keyboard-friendly interactions.
+- Avoid unnecessary re-renders and expensive client-side effects.

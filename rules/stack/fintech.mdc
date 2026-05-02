@@ -1,0 +1,20 @@
+---
+description: Fintech safety rules — auto-apply when task involves money, payments, banking, transactions, wallets, loans, interest, tax, KYC, fraud, or any financial calculation
+alwaysApply: false
+---
+
+# Fintech Auto-Rules
+
+When any task involves money, payments, banking, transactions,
+wallets, loans, interest, tax, KYC, fraud, or financial calculations:
+
+1. ALWAYS load the fintech skill first
+   - Cursor path: ~/.cursor/skills/fintech/SKILL.md
+   - Antigravity path: ~/.gemini/antigravity/skills/fintech/SKILL.md
+2. NEVER use float for money - use integers (cents) or Decimal
+3. ALWAYS wrap balance updates in database transactions
+4. ALWAYS add idempotency keys to payment requests
+5. ALWAYS validate and sanitize financial inputs with zod
+6. ALWAYS encrypt sensitive financial data
+7. NEVER trust client-side calculations for money
+8. ALWAYS implement audit logging for transactions

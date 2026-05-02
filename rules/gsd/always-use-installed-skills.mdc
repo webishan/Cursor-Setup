@@ -1,0 +1,23 @@
+---
+description: Always consider installed UI and accessibility skills first
+alwaysApply: true
+---
+
+# Skill Auto-Trigger Policy
+
+Always prefer installed skills before ad-hoc approaches.
+
+## Priority skills
+
+- `impeccable`: Use for UI polish, visual hierarchy, UX copy, motion, design critique, and frontend quality improvements.
+- `frontend-design`: Use for component/page design decisions, responsive behavior, usability refinements, and interaction patterns.
+- `ui-ux-pro-max`: Use for advanced UI styling, design-system shaping, landing page/UI upgrades, and stronger visual execution.
+- Accessibility skills from `accessibility-agents` (for example `wcag-guide`, `web-issue-fixer`, `contrast-master`, `aria-specialist`): Use for audits, WCAG conformance, semantic fixes, keyboard/screen-reader support, and accessibility regressions.
+
+## Trigger guidance
+
+- If the task is UI/UX/design related, invoke one or more of: `impeccable`, `frontend-design`, `ui-ux-pro-max`.
+- If the task mentions accessibility, WCAG, ARIA, contrast, keyboard navigation, screen readers, forms, or compliance, invoke relevant accessibility skills first.
+- When both design and accessibility apply, combine design skill(s) with accessibility skill(s).
+- Prefer skill-driven workflow before writing custom process guidance.
+

@@ -1,0 +1,25 @@
+---
+description: Bootstrap awesome-claude-code resources with focused usage — apply when user asks for proven workflows, command packs, hooks, or CLAUDE.md/ANTIGRAVITY.md examples
+alwaysApply: false
+---
+
+# Awesome Claude Code Bootstrap
+
+`awesome-claude-code` is installed as a skill.
+
+Skill paths:
+- Cursor: ~/.cursor/skills/awesome-claude-code
+- Antigravity: ~/.gemini/antigravity/skills/awesome-claude-code
+
+Use it as a curated reference source, not as an auto-execute plugin.
+
+## Preferred usage
+
+- Use curated patterns from awesome-claude-code when user asks for proven workflows, command packs, hooks, or CLAUDE.md examples.
+- Prefer lightweight adoption: copy only relevant pieces into project-local config.
+- For repository trust and safety checks, use `/evaluate-repository` when available.
+
+## Guardrails
+
+- Do not auto-apply large workflow bundles without user approval.
+- Keep existing project conventions first; treat awesome resources as optional enhancements.

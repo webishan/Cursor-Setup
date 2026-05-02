@@ -1,0 +1,13 @@
+---
+description: Database access and schema safety standards
+globs: "**/*.{sql,ts,js,py,prisma}"
+alwaysApply: false
+---
+
+# Database Rules
+
+- Use parameterized queries or ORM-safe APIs only.
+- Apply migrations for schema changes; no manual drift.
+- Add indexes for hot query paths when introducing new filters.
+- Treat destructive operations as explicit and auditable.
+- Keep data access code centralized to avoid duplication.

@@ -1,0 +1,20 @@
+---
+description: Run 6-agent review pipeline (code-review, tests, architecture, compliance, docs, orchestration) — auto-apply for substantial implementation work, merges, or release-sensitive changes
+alwaysApply: false
+---
+
+# 6-Agent Cursor Workflow
+
+For substantial implementation work, run this sequence:
+1. `code-reviewer` after coding changes
+2. `test-writer` to add/verify tests
+3. `architecture-reviewer` for structural risk checks
+4. `compliance-reviewer` before release-sensitive merges
+5. `doc-generator` after behavior/API updates
+6. `orchestrator` to produce one prioritized briefing
+
+Execution rules:
+- Prioritize bug/security/risk findings over style comments.
+- Always include actionable fixes with file references.
+- Do not claim success without verification commands.
+- Keep summaries concise and severity-ordered.

@@ -1,0 +1,36 @@
+---
+description: Auto-bootstrap workflow when user starts a new project, app, website, feature, or says things like 'build X', 'create X from scratch', 'start a new project', 'initialize'
+alwaysApply: false
+---
+
+# New Project Auto-Bootstrap
+
+When the user starts working on a NEW project (says things like "start a
+new project", "build a new app", "create a new website", "lets build X
+from scratch", "initialize project", "new feature"):
+
+## Step 1 - Research & Requirements
+
+**In Cursor:** Automatically run `/gsd/new-project`
+This will ask questions, do research, create requirements and roadmap.
+
+**In Antigravity:** Follow this sequence automatically:
+1. Ask 3-5 clarifying questions about the project goals and constraints
+2. Research best tech stack for the use case
+3. Create an `implementation_plan.md` with phased milestones
+4. Create a `task.md` with prioritized work items
+
+## Step 2 - Apply Relevant Skills
+Based on the project type, automatically load:
+- UI/frontend work → ui-ux-pro-max + framer-motion + impeccable
+- Any web UI code → accessibility-agents
+- All projects → superpowers (brainstorming before coding)
+- Fintech/payments → fintech skill (auto-triggered by fintech rule)
+
+## Step 3 - Before Writing ANY Code
+1. Brainstorm and clarify requirements first
+2. Create a plan with phases and milestones
+3. Get implicit or explicit approval on the approach
+4. Only then execute phase by phase
+
+NEVER jump straight into writing code without going through these steps.

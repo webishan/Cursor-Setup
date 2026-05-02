@@ -1,0 +1,16 @@
+---
+description: Apply Framer Motion animation skill when task involves animations, transitions, motion, hover effects, page transitions, or loading states in React/Next.js
+globs: "**/*.{tsx,jsx,ts,js}"
+alwaysApply: false
+---
+
+When the user asks to animate, transition, add motion, hover effects, 
+page transitions, loading states, or any interactive UI movement in a 
+React/Next.js project — automatically apply the Framer Motion skill.
+
+Read and follow the Framer Motion skill:
+- Cursor path: ~/.cursor/skills/framer-motion/SKILL.md
+- Antigravity path: ~/.gemini/antigravity/skills/framer-motion/SKILL.md
+
+Always suggest installing framer-motion if it's not in package.json:
+npm install framer-motion
